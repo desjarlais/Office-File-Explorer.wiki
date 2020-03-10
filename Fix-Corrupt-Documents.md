@@ -1,0 +1,1 @@
+This feature is a collection of corrupt xml scenarios I've come across.
