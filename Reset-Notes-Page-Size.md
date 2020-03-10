@@ -1,0 +1,1 @@
+This is a feature that will reset the notes page for a PowerPoint presentation.  There are times when the size gets changed or does not get updated which can cause the layout to become difficult to see the content.
