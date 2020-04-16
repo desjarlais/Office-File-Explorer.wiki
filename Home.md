@@ -3,7 +3,7 @@
 This wiki is to provide some additional details about some of the features included in this tool.  The following pages are provided as somewhat an explanation of what is happening in the tool when the button is pressed.
 
 ## Word
-* Fix corrupt documents
+* [Fix corrupt documents](https://github.com/desjarlais/Office-File-Explorer/issues)
 
 ## PowerPoint 
-* Reset notes page size
+* [Reset notes page size](https://github.com/desjarlais/Office-File-Explorer/issues)
