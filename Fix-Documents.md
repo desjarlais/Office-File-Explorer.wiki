@@ -3,16 +3,17 @@ This button is displayed for files that aren't necessarily corrupt from an xml t
 # Bookmarks
 ### Definition: 
 There are times when the start or end tag is missing. When a bookmark is created, it should have a model such as this.
-<w:bookmarkStart w:id="0" w:name="testing123"/>
-<w:r>
-<w:t>This is sentence two.</w:t>
-</w:r>
-</w:p>
-<w:p>
-<w:r>
-<w:t xml:space="preserve">This </w:t>
-</w:r>
-<w:bookmarkEnd w:id="0"/>
+
+<w:bookmarkStart w:id="0" w:name="testing123"/><br/>
+<w:r><br/>
+<w:t>This is sentence two.</w:t><br/>
+</w:r><br/>
+</w:p><br/>
+<w:p><br/>
+<w:r><br/>
+<w:t xml:space="preserve">This </w:t><br/>
+</w:r><br/>
+<w:bookmarkEnd w:id="0"/><br/>
 
 ### Fix:
 The fix here is to create two lists, one of start tags and one with end tags.  Then essentially go through each start tag and see if the end tag has the same id number.  When an orphaned bookmark tag is found, simply delete it.  We could try adding it back but I’m not sure how to know where the tag is “supposed” to be, so I’m deleting it instead.
