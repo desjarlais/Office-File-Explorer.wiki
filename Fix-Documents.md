@@ -1,6 +1,6 @@
 This button is displayed for files that aren't necessarily corrupt from an xml tag structure perspective. These are for files that have valid xml, but they are marked up in a way that in most cases, is not valid for the file format. There are a few known scenarios that have been added to this feature and can be used to try correcting a file.
 
-# Fix Bookmarks
+# Bookmarks
 ### Definition: 
 There are times when the start or end tag is missing. When a bookmark is created, it should have a model such as this.
 <w:bookmarkStart w:id="0" w:name="testing123"/>
